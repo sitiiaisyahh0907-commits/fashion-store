@@ -1,0 +1,62 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fashion Store</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER -->
+    <header>
+        <h2>FASHION STORE.</h2>
+
+        <nav>
+            <a href="#home">Home</a>
+            <a href="#produk">Products</a>
+            <a href="#tentang">About</a>
+            <a href="javascript:void(0)" onclick="lihatKeranjang()">
+                Cart (<span id="jumlah">0</span>)
+            </a>
+        </nav>
+    </header>
+
+    <!-- HERO -->
+    <section class="hero" id="home">
+        <p>NEW COLLECTION</p>
+
+        <h1>Discover Your<br>Own Style.</h1>
+
+        <p>Simple fashion for an extraordinary look.</p>
+
+        <a href="#produk">Shop Now</a>
+    </section>
+
+    <!-- PRODUK -->
+    <section class="produk-section" id="produk">
+        <h2>Latest Collection</h2>
+        <p>Choose your favorite outfit.</p>
+
+        <div class="produk-container" id="daftar-produk"></div>
+    </section>
+
+    <!-- TENTANG -->
+    <section class="tentang" id="tentang">
+        <h2>About Us</h2>
+        <p>
+            Fashion Store provides modern, comfortable,
+            and high-quality clothing collections.
+        </p>
+    </section>
+
+    <!-- FOOTER -->
+    <footer>
+        <p>© 2026 Fashion Store</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
